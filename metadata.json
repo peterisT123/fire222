@@ -1,0 +1,5 @@
+{
+  "name": "Property Insurance Roadmap",
+  "description": "An interactive decision tree application for property insurance claims, following the official roadmap logic in Latvian.",
+  "requestFramePermissions": []
+}
