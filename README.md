@@ -14,7 +14,38 @@ View your app in AI Studio: https://ai.studio/apps/drive/1WBBRabE86Ts9eFSSuHvEyH
 
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+
+2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key (optional)
+
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Build for Production
+
+To build the project for deployment on a web server:
+
+1. Build the project:
+   ```bash
+   npm run build
+   ```
+
+2. The built files will be in the `dist/` directory
+
+3. Serve the built files using any static web server:
+   ```bash
+   # Using Python's built-in server
+   cd dist
+   python3 -m http.server 8080
+   
+   # Or using Node.js serve package
+   npx serve dist
+   
+   # Or deploy to any static hosting service (GitHub Pages, Netlify, Vercel, etc.)
+   ```
+
+4. Open your browser and navigate to `http://localhost:8080`
